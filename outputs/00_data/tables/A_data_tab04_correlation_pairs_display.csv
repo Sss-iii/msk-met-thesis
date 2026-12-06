@@ -1,0 +1,4 @@
+Feature 1,Feature 2,Spearman,Pearson
+Fraction genome altered,MSI score,0.65,0.03
+Tumor purity (%),MSI score,0.45,0.09
+Metastasis count,Metastatic site count,0.96,0.93

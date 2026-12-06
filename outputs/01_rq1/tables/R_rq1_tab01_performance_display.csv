@@ -1,0 +1,6 @@
+Model,Test ROC-AUC,Test Brier score,Largest calibration deviation
+Logistic Regression,0.800 ± 0.005,0.183 ± 0.002,0.055
+Random Forest,0.792 ± 0.006,0.188 ± 0.002,0.102
+XGBoost,**0.811 ± 0.005**,**0.177 ± 0.003**,0.037
+TabNet,0.793 ± 0.007,0.185 ± 0.004,**0.023**
+Naive baseline (base rate),0.500 ± 0.000,0.248 ± 0.000,-

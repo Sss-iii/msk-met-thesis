@@ -1,0 +1,35 @@
+Feature,Group,Type,Missing,Summary
+Age at sequencing (years),Demographic,numeric,235 (1.09%),median 63.68 (IQR 54.41-71.35)
+Sex,Demographic,categorical,1 (0.00%),2 levels; most frequent Female (51.6%)
+Cancer type,Clinical,categorical,0 (0.00%),27 levels; most frequent Non-Small Cell Lung Cancer (18.0%)
+Subtype,Clinical,categorical,0 (0.00%),50 levels; most frequent Lung Adenocarcinoma (15.5%)
+Sample type,Clinical,categorical,0 (0.00%),2 levels; most frequent Primary (54.5%)
+Tumor purity (%),Clinical,numeric,377 (1.75%),median 40.00 (IQR 20.00-60.00)
+Metastatic site (sample),Clinical,categorical,0 (0.00%),22 levels; most frequent Primary sample (54.5%)
+Mets: Adrenal gland,Metastatic,binary,0 (0.00%),yes 8.4%
+Mets: Biliary tract,Metastatic,binary,0 (0.00%),yes 12.4%
+Mets: Bladder/UT,Metastatic,binary,0 (0.00%),yes 8.5%
+Mets: Bone,Metastatic,binary,0 (0.00%),yes 33.4%
+Mets: Bowel,Metastatic,binary,0 (0.00%),yes 14.9%
+Mets: Breast,Metastatic,binary,0 (0.00%),yes 1.4%
+Mets: CNS/Brain,Metastatic,binary,0 (0.00%),yes 13.6%
+Mets: Distant LN,Metastatic,binary,0 (0.00%),yes 28.1%
+Mets: Female genital,Metastatic,binary,0 (0.00%),yes 9.6%
+Mets: Head and neck,Metastatic,binary,0 (0.00%),yes 1.8%
+Mets: Intra-abdominal,Metastatic,binary,0 (0.00%),yes 28.6%
+Mets: Kidney,Metastatic,binary,0 (0.00%),yes 4.1%
+Mets: Liver,Metastatic,binary,0 (0.00%),yes 40.8%
+Mets: Lung,Metastatic,binary,0 (0.00%),yes 36.8%
+Mets: Male genital,Metastatic,binary,0 (0.00%),yes 4.2%
+Mets: Mediastinum,Metastatic,binary,0 (0.00%),yes 4.2%
+Mets: Ovary,Metastatic,binary,0 (0.00%),yes 4.6%
+Mets: Pleura,Metastatic,binary,0 (0.00%),yes 16.4%
+Mets: PNS,Metastatic,binary,0 (0.00%),yes 8.7%
+Mets: Skin,Metastatic,binary,0 (0.00%),yes 6.2%
+Mets: Unspecified,Metastatic,binary,0 (0.00%),yes 73.9%
+Metastasis count,Metastatic,numeric,0 (0.00%),median 4.00 (IQR 2.00-6.00)
+Metastatic site count,Metastatic,numeric,0 (0.00%),median 3.00 (IQR 2.00-5.00)
+Fraction genome altered,Genomic,numeric,0 (0.00%),median 0.16 (IQR 0.04-0.32)
+TMB (mutations/Mb),Genomic,numeric,0 (0.00%),median 4.32 (IQR 2.59-6.92)
+MSI score,Genomic,numeric,3 (0.01%),median 0.27 (IQR 0.05-0.94)
+MSI type,Genomic,categorical,1 (0.00%),4 levels; most frequent Stable (85.2%)

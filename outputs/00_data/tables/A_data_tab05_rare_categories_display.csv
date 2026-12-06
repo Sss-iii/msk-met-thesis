@@ -1,0 +1,7 @@
+Feature,Levels,Levels < 1%,% rows in levels < 1%
+sex,2,0,0.0
+cancer_type,27,9,5.1
+subtype,50,26,15.8
+sample_type,2,0,0.0
+metastatic_site,22,12,3.6
+msi_type,4,0,0.0

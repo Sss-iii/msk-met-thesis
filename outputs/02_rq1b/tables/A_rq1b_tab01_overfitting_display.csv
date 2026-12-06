@@ -1,0 +1,6 @@
+Cancer type,Training patients per fold,Train ROC-AUC,Validation ROC-AUC,Gap,Folds with gap > 0.10
+Non-small cell lung,"3,107.2",0.808,0.772,0.036,0 of 50
+Colorectal,"2,578.4",0.832,0.805,0.026,0 of 50
+Breast,"1,596.8",0.866,0.820,0.045,1 of 50
+Pancreatic,"1,486.4",0.781,0.739,0.043,1 of 50
+Prostate,"1,409.6",0.888,0.853,0.036,0 of 50

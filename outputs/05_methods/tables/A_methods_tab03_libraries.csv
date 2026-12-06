@@ -1,0 +1,11 @@
+Library,Version,Used for
+Python,3.13.0,All code
+numpy,2.1.3,Arrays
+pandas,2.3.3,Data handling
+scipy,1.17.1,t distribution (corrected t-test)
+scikit-learn,1.8.0,"Pipelines, cross-validation, LR, RF, metrics, permutation importance"
+xgboost,3.4.1,XGBoost
+torch,2.14.1,Back end of TabNet
+pytorch-tabnet,4.1.0,TabNet
+matplotlib,3.10.7,Figures
+joblib,1.5.3,Saving fitted models

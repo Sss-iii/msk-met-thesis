@@ -1,0 +1,12 @@
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.2cm}>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X}
+\toprule
+Model & Train ROC-AUC & Validation ROC-AUC & Test ROC-AUC & Train Brier & Test Brier \\
+\midrule
+Logistic Regression & 0.804 $\pm$ 0.001 & 0.800 $\pm$ 0.001 & 0.800 $\pm$ 0.005 & 0.181 $\pm$ 0.001 & 0.183 $\pm$ 0.002 \\
+Random Forest & 0.848 $\pm$ 0.001 & 0.792 $\pm$ 0.001 & 0.792 $\pm$ 0.006 & 0.169 $\pm$ 0.001 & 0.188 $\pm$ 0.002 \\
+XGBoost & 0.848 $\pm$ 0.016 & \textbf{0.809 $\pm$ 0.002} & \textbf{0.811 $\pm$ 0.005} & 0.159 $\pm$ 0.008 & \textbf{0.177 $\pm$ 0.003} \\
+TabNet & 0.810 $\pm$ 0.009 & 0.792 $\pm$ 0.002 & 0.793 $\pm$ 0.007 & 0.178 $\pm$ 0.005 & 0.185 $\pm$ 0.004 \\
+Naive baseline (base rate) & - & - & 0.500 $\pm$ 0.000 & 0.248 $\pm$ 0.000 & 0.248 $\pm$ 0.000 \\
+\bottomrule
+\end{tabularx}

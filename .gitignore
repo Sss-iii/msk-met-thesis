@@ -1,0 +1,29 @@
+# Patient-level data: never in this repository (see README, "Data")
+Data/
+data/
+data_processed/
+*.tsv
+
+# Per-patient outputs and fitted models written by the scripts
+outputs/**/raw/predictions_*.csv
+outputs/**/raw/*.joblib
+outputs/**/raw/per_model/
+outputs/**/raw/timing/
+outputs/00_data/figure_data/A_data_fig02_boxplots_outliers.csv
+outputs/archive/
+
+# Run logs (written by the scripts; may contain local paths)
+logs/
+
+# Python / editor
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.idea/
+.env
+
+# Written by 02_rq1_models.py but not used in the thesis
+outputs/01_rq1/raw/run_info.json

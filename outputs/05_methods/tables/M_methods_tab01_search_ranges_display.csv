@@ -1,0 +1,9 @@
+Model,Hyperparameter,Search range,Chosen values (folds of 50)
+Logistic Regression,"C: how freely the weights may grow (smaller C, simpler model)","0.001, 0.01, 0.1, 1, 10","0.1: 49, 1: 1"
+Random Forest,Number of trees: trees that vote together,"50, 100, 200, 500","500: 48, 100: 1, 200: 1"
+,Maximum tree depth: splits in a row within one tree,"5, 10",10: 50
+XGBoost,Number of trees: trees added one after another,"50, 100, 500, 2000","2000: 27, 500: 23"
+,Learning rate: how much each new tree may correct,"0.001, 0.01, 0.1, 0.3, 0.5","0.1: 22, 0.5: 15, 0.3: 13"
+,Maximum tree depth: splits in a row within one tree,"1, 2, 3, 6, 9","2: 23, 1: 16, 3: 11"
+TabNet,Layer width: size of the output of each decision step,"2, 4, 8, 16","4: 20, 8: 15, 2: 14, 16: 1"
+,Learning rate: size of each update of the network weights,"0.01, 0.02, 0.04, 0.08","0.08: 29, 0.04: 20, 0.02: 1"

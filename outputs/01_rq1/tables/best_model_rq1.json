@@ -1,0 +1,19 @@
+{
+  "best_model": "XGBoost",
+  "rule_step": "1: highest mean ROC-AUC, significantly higher than the second",
+  "highest_auc": "XGBoost",
+  "second_auc": "LR",
+  "auc_p_holm_top_two": 9.455591375886663e-11,
+  "auc_means": {
+    "LR": 0.8001836614550593,
+    "RF": 0.7923008700147568,
+    "XGBoost": 0.8107773768692816,
+    "TabNet": 0.7933680808561897
+  },
+  "brier_means": {
+    "LR": 0.1825609050048491,
+    "RF": 0.188078182488117,
+    "XGBoost": 0.17685794651508327,
+    "TabNet": 0.1854363963007927
+  }
+}

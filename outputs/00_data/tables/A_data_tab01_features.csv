@@ -1,0 +1,35 @@
+feature,group,type,n_missing,pct_missing,median,q1,q3,n_levels,most_frequent,pct_most_frequent,n_yes,pct_yes
+age_at_sequencing,Demographic,numeric,235,1.090689687180915,63.68,54.41,71.35,,,,,
+sex,Demographic,categorical,1,0.00464123271140815,,,,2.0,Female,51.633713914415665,,
+cancer_type,Clinical,categorical,0,0.0,,,,27.0,Non-Small Cell Lung Cancer,18.026547851109253,,
+subtype,Clinical,categorical,0,0.0,,,,50.0,Lung Adenocarcinoma,15.543488350505893,,
+sample_type,Clinical,categorical,0,0.0,,,,2.0,Primary,54.492713264643086,,
+tumor_purity,Clinical,numeric,377,1.7497447322008726,40.0,20.0,60.0,,,,,
+metastatic_site,Clinical,categorical,0,0.0,,,,22.0,Primary sample,54.492713264643086,,
+mets_adrenal_gland,Metastatic,binary,0,0.0,,,,,,,1808.0,8.391348742225935
+mets_biliary_tract,Metastatic,binary,0,0.0,,,,,,,2668.0,12.382808874036943
+mets_bladder_ut,Metastatic,binary,0,0.0,,,,,,,1824.0,8.465608465608465
+mets_bone,Metastatic,binary,0,0.0,,,,,,,7197.0,33.402951824004454
+mets_bowel,Metastatic,binary,0,0.0,,,,,,,3212.0,14.907639469042977
+mets_breast,Metastatic,binary,0,0.0,,,,,,,308.0,1.4294996751137101
+mets_cns_brain,Metastatic,binary,0,0.0,,,,,,,2921.0,13.557040750023205
+mets_distant_ln,Metastatic,binary,0,0.0,,,,,,,6049.0,28.0748166713079
+mets_female_genital,Metastatic,binary,0,0.0,,,,,,,2076.0,9.635199108883318
+mets_head_and_neck,Metastatic,binary,0,0.0,,,,,,,390.0,1.8100807574491784
+mets_intra_abdominal,Metastatic,binary,0,0.0,,,,,,,6159.0,28.585352269562797
+mets_kidney,Metastatic,binary,0,0.0,,,,,,,874.0,4.056437389770723
+mets_liver,Metastatic,binary,0,0.0,,,,,,,8793.0,40.810359231411866
+mets_lung,Metastatic,binary,0,0.0,,,,,,,7929.0,36.80033416875522
+mets_male_genital,Metastatic,binary,0,0.0,,,,,,,908.0,4.2142393019585995
+mets_mediastinum,Metastatic,binary,0,0.0,,,,,,,895.0,4.153903276710294
+mets_ovary,Metastatic,binary,0,0.0,,,,,,,982.0,4.557690522602803
+mets_pleura,Metastatic,binary,0,0.0,,,,,,,3525.0,16.36034530771373
+mets_pns,Metastatic,binary,0,0.0,,,,,,,1870.0,8.67910517033324
+mets_skin,Metastatic,binary,0,0.0,,,,,,,1327.0,6.158915808038615
+mets_unspecified,Metastatic,binary,0,0.0,,,,,,,15919.0,73.88378353290635
+met_count,Metastatic,numeric,0,0.0,4.0,2.0,6.0,,,,,
+met_site_count,Metastatic,numeric,0,0.0,3.0,2.0,5.0,,,,,
+fraction_genome_altered,Genomic,numeric,0,0.0,0.1604,0.0383,0.3229,,,,,
+tmb,Genomic,numeric,0,0.0,4.32349047492,2.59409428495,6.91758475987,,,,,
+msi_score,Genomic,numeric,3,0.01392369813422445,0.27,0.05,0.94,,,,,
+msi_type,Genomic,categorical,1,0.00464123271140815,,,,4.0,Stable,85.2455212104335,,

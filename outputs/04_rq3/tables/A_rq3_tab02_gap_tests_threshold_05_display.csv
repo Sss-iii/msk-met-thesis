@@ -1,0 +1,9 @@
+Comparison,Criterion,Unit,Gap [95% CI],t (df = 49),p,p (Holm)
+Black - White,ROC-AUC,,"-0.0322 [-0.0593, -0.0051]",-2.38,0.021,0.059
+Black - White,Brier score,,"+0.0154 [+0.0028, +0.0281]",2.45,0.018,0.059
+Black - White,False negative rate,percentage points,"+2.4 [-2.1, +7.0]",1.07,0.288,0.288
+Black - White,False positive rate,percentage points,"+5.2 [+1.1, +9.3]",2.53,0.015,0.059
+Asian - White,ROC-AUC,,"-0.0085 [-0.0288, +0.0118]",-0.84,0.403,1.000
+Asian - White,Brier score,,"+0.0032 [-0.0064, +0.0127]",0.66,0.511,1.000
+Asian - White,False negative rate,percentage points,"-1.8 [-5.7, +2.0]",-0.95,0.346,1.000
+Asian - White,False positive rate,percentage points,"+2.0 [-0.4, +4.3]",1.69,0.098,0.393

@@ -1,0 +1,9 @@
+metric,model,mean,is_best,not_different_from_best
+test_auc,LR,0.8001836614550593,False,False
+test_auc,RF,0.7923008700147568,False,False
+test_auc,XGBoost,0.8107773768692816,True,True
+test_auc,TabNet,0.7933680808561897,False,False
+test_brier,LR,0.1825609050048491,False,False
+test_brier,RF,0.188078182488117,False,False
+test_brier,XGBoost,0.17685794651508327,True,True
+test_brier,TabNet,0.1854363963007927,False,False

@@ -1,0 +1,35 @@
+feature,type,level,q1_deceased,median_deceased,q3_deceased,q1_alive,median_alive,q3_alive,pct_deceased,pct_alive
+age_at_sequencing,numeric,,55.775000000000006,64.82,72.305,53.087500000000006,62.815,70.53,,
+sex,categorical,Female,,,,,,,50.77507442767683,52.346662148424265
+cancer_type,categorical,Non-Small Cell Lung Cancer,,,,,,,19.82342675290011,16.543837357052098
+subtype,categorical,Lung Adenocarcinoma,,,,,,,16.72312904219279,14.570097416349004
+sample_type,categorical,Primary,,,,,,,47.47972487424289,60.27954256670902
+tumor_purity,numeric,,20.0,40.0,60.0,20.0,40.0,50.0,,
+metastatic_site,categorical,Primary sample,,,,,,,47.47972487424289,60.27954256670902
+mets_adrenal_gland,binary,1,,,,,,,12.914485165794066,4.659042778483693
+mets_biliary_tract,binary,1,,,,,,,16.959244430756595,8.606522659889878
+mets_bladder_ut,binary,1,,,,,,,9.095575402936044,7.94578568403219
+mets_bone,binary,1,,,,,,,46.237552612668104,22.812367640830157
+mets_bowel,binary,1,,,,,,,17.421209321424904,12.833545108005083
+mets_breast,binary,1,,,,,,,1.9197207678883073,1.0249894112664126
+mets_cns_brain,binary,1,,,,,,,20.94240837696335,7.462939432443879
+mets_distant_ln,binary,1,,,,,,,35.407042398111074,22.024565861922913
+mets_female_genital,binary,1,,,,,,,9.383020223796326,9.843286742905548
+mets_head_and_neck,binary,1,,,,,,,2.279026793963659,1.423125794155019
+mets_intra_abdominal,binary,1,,,,,,,37.20357252848783,21.47395171537484
+mets_kidney,binary,1,,,,,,,5.3279950723745,3.007200338839475
+mets_liver,binary,1,,,,,,,56.811415665742736,27.606946209233374
+mets_lung,binary,1,,,,,,,47.880094446155425,27.657772130453196
+mets_male_genital,binary,1,,,,,,,3.6135920336721075,4.709868699703516
+mets_mediastinum,binary,1,,,,,,,5.995277692228724,2.6344769165607795
+mets_ovary,binary,1,,,,,,,5.071347910892105,4.133841592545531
+mets_pleura,binary,1,,,,,,,22.307771276049685,11.452774248199916
+mets_pns,binary,1,,,,,,,13.5612360127297,4.650571791613723
+mets_skin,binary,1,,,,,,,7.62755363925675,4.947056332062686
+mets_unspecified,binary,1,,,,,,,74.55086746740581,73.33333333333333
+met_count,numeric,,3.0,5.0,8.0,1.0,3.0,5.0,,
+met_site_count,numeric,,3.0,4.0,6.0,1.0,2.0,4.0,,
+fraction_genome_altered,numeric,,0.0494,0.186,0.3503,0.0313,0.1385,0.2985,,
+tmb,numeric,,2.59409428495,4.32349047492,6.91758475987,1.95743939523,4.32349047492,6.91758475987,,
+msi_score,numeric,,0.07,0.35,1.07,0.0,0.22,0.82,,
+msi_type,categorical,Stable,,,,,,,85.21560574948666,85.27742481999152

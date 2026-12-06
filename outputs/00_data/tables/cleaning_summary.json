@@ -1,0 +1,174 @@
+{
+  "raw_sha256_before": "c4ece63d499275d65b92102b0ee1eec8b9ccac2f63962bc53e0ee263063cc909",
+  "raw_sha256_after": "c4ece63d499275d65b92102b0ee1eec8b9ccac2f63962bc53e0ee263063cc909",
+  "steps": [
+    {
+      "step": "rows_raw",
+      "value": 25775,
+      "expected": 25775,
+      "matches_expected": true
+    },
+    {
+      "step": "columns_raw",
+      "value": 55,
+      "expected": null,
+      "matches_expected": null
+    },
+    {
+      "step": "rows_cohort",
+      "value": 21546,
+      "expected": 21546,
+      "matches_expected": true
+    },
+    {
+      "step": "rows_excluded_non_metastatic",
+      "value": 4229,
+      "expected": 4229,
+      "matches_expected": true
+    },
+    {
+      "step": "pct_deceased",
+      "value": 45.2,
+      "expected": 45.2,
+      "matches_expected": true
+    },
+    {
+      "step": "unique_patient_id",
+      "value": 21546,
+      "expected": 21546,
+      "matches_expected": true
+    },
+    {
+      "step": "n_race_white",
+      "value": 17161,
+      "expected": null,
+      "matches_expected": null
+    },
+    {
+      "step": "n_race_black",
+      "value": 1330,
+      "expected": null,
+      "matches_expected": null
+    },
+    {
+      "step": "n_race_asian",
+      "value": 1515,
+      "expected": null,
+      "matches_expected": null
+    },
+    {
+      "step": "n_race_other_unknown",
+      "value": 1540,
+      "expected": null,
+      "matches_expected": null
+    },
+    {
+      "step": "pct_race_white",
+      "value": 79.6,
+      "expected": null,
+      "matches_expected": null
+    },
+    {
+      "step": "pct_race_black",
+      "value": 6.2,
+      "expected": null,
+      "matches_expected": null
+    },
+    {
+      "step": "pct_race_asian",
+      "value": 7.0,
+      "expected": null,
+      "matches_expected": null
+    },
+    {
+      "step": "pct_race_other_unknown",
+      "value": 7.1,
+      "expected": null,
+      "matches_expected": null
+    },
+    {
+      "step": "columns_dropped",
+      "value": 20,
+      "expected": null,
+      "matches_expected": null
+    },
+    {
+      "step": "metastatic_site_recoded_primary_sample",
+      "value": 11741,
+      "expected": 11741,
+      "matches_expected": true
+    },
+    {
+      "step": "metastatic_site_primary_agrees_with_sample_type",
+      "value": 21546,
+      "expected": 21546,
+      "matches_expected": true
+    },
+    {
+      "step": "msi_score_negative_set_missing",
+      "value": 1,
+      "expected": null,
+      "matches_expected": null
+    },
+    {
+      "step": "mets_flags_yes_no_to_0_1",
+      "value": 21,
+      "expected": 21,
+      "matches_expected": true
+    },
+    {
+      "step": "n_features",
+      "value": 34,
+      "expected": 34,
+      "matches_expected": true
+    },
+    {
+      "step": "n_features_binary",
+      "value": 21,
+      "expected": 21,
+      "matches_expected": true
+    },
+    {
+      "step": "n_features_numeric",
+      "value": 7,
+      "expected": 7,
+      "matches_expected": true
+    },
+    {
+      "step": "n_features_categorical",
+      "value": 6,
+      "expected": 6,
+      "matches_expected": true
+    },
+    {
+      "step": "missing_age_at_sequencing",
+      "value": 235,
+      "expected": 235,
+      "matches_expected": true
+    },
+    {
+      "step": "missing_tumor_purity",
+      "value": 377,
+      "expected": 377,
+      "matches_expected": true
+    },
+    {
+      "step": "missing_msi_score",
+      "value": 3,
+      "expected": 3,
+      "matches_expected": true
+    },
+    {
+      "step": "missing_sex",
+      "value": 1,
+      "expected": 1,
+      "matches_expected": true
+    },
+    {
+      "step": "missing_msi_type",
+      "value": 1,
+      "expected": 1,
+      "matches_expected": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+group,n_features,n_numeric,n_binary,n_categorical,features_with_missing,features
+Demographic,2,1,0,1,2,"age_at_sequencing, sex"
+Clinical,5,1,0,4,1,"cancer_type, subtype, sample_type, tumor_purity, metastatic_site"
+Metastatic,23,2,21,0,0,"mets_adrenal_gland, mets_biliary_tract, mets_bladder_ut, mets_bone, mets_bowel, mets_breast, mets_cns_brain, mets_distant_ln, mets_female_genital, mets_head_and_neck, mets_intra_abdominal, mets_kidney, mets_liver, mets_lung, mets_male_genital, mets_mediastinum, mets_ovary, mets_pleura, mets_pns, mets_skin, mets_unspecified, met_count, met_site_count"
+Genomic,4,3,0,1,2,"fraction_genome_altered, tmb, msi_score, msi_type"

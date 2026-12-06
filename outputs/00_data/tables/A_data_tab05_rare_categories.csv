@@ -1,0 +1,7 @@
+feature,n_levels,n_levels_below_1pct,pct_rows_in_rare_levels
+sex,2,0,0.0
+cancer_type,27,9,5.082149818991924
+subtype,50,26,15.831244778613199
+sample_type,2,0,0.0
+metastatic_site,22,12,3.5505430242272347
+msi_type,4,0,0.0

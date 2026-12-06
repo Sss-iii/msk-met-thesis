@@ -1,0 +1,17 @@
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{2.7cm}ccc}
+\toprule
+Criterion & Unit & Gap [95\% CI] & t (df = 49) & p & p (Holm) \\
+\midrule
+\multicolumn{6}{l}{\textit{Black - White}} \\
+ROC-AUC &  & -0.0322 [-0.0593, -0.0051] & -2.38 & 0.021 & 0.054 \\
+Brier score &  & +0.0154 [+0.0028, +0.0281] & 2.45 & 0.018 & 0.054 \\
+False negative rate & percentage points & +1.7 [-2.4, +5.9] & 0.84 & 0.405 & 0.405 \\
+False positive rate & percentage points & +5.5 [+1.6, +9.4]$^{*}$ & 2.83 & 0.007 & 0.027 \\
+\multicolumn{6}{l}{\textit{Asian - White}} \\
+ROC-AUC &  & -0.0085 [-0.0288, +0.0118] & -0.84 & 0.403 & 0.806 \\
+Brier score &  & +0.0032 [-0.0064, +0.0127] & 0.66 & 0.511 & 0.806 \\
+False negative rate & percentage points & -2.6 [-6.0, +0.9] & -1.50 & 0.140 & 0.562 \\
+False positive rate & percentage points & +2.1 [-0.8, +5.1] & 1.46 & 0.152 & 0.562 \\
+\bottomrule
+\end{tabularx}

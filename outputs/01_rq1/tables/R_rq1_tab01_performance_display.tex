@@ -1,0 +1,12 @@
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.6cm}>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X}
+\toprule
+Model & Test ROC-AUC & Test Brier score & Largest calibration deviation \\
+\midrule
+Logistic Regression & 0.800 $\pm$ 0.005 & 0.183 $\pm$ 0.002 & 0.055 \\
+Random Forest & 0.792 $\pm$ 0.006 & 0.188 $\pm$ 0.002 & 0.102 \\
+XGBoost & \textbf{0.811 $\pm$ 0.005} & \textbf{0.177 $\pm$ 0.003} & 0.037 \\
+TabNet & 0.793 $\pm$ 0.007 & 0.185 $\pm$ 0.004 & \textbf{0.023} \\
+Naive baseline (base rate) & 0.500 $\pm$ 0.000 & 0.248 $\pm$ 0.000 & - \\
+\bottomrule
+\end{tabularx}

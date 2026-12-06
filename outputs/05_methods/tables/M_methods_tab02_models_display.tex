@@ -1,0 +1,11 @@
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.1cm}>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
+\toprule
+Model & Role & Main strength & Main weakness \\
+\midrule
+Logistic Regression & Baseline & Simple and interpretable; as accurate as ML in well-designed comparisons & Combines the features in a weighted sum, so it misses interactions unless they are added \\
+Random Forest & Tree ensemble (trees in parallel) & Learns interactions; voting over many trees limits overfitting & Averaging can pull probabilities toward the middle, which harms calibration \\
+XGBoost & Tree ensemble (trees in sequence) & Most accurate model in several cancer survival studies & More hyperparameters to tune, so more computing time \\
+TabNet & Deep-learning model for tables & Selects features per patient and shows which it used & Results vary between data sets and runs; longest training time \\
+\bottomrule
+\end{tabularx}

@@ -1,0 +1,5 @@
+Model,Test accuracy (threshold 0.5)
+Logistic Regression,0.724 ± 0.006
+Random Forest,0.719 ± 0.006
+TabNet,0.717 ± 0.025
+XGBoost,**0.736 ± 0.006**

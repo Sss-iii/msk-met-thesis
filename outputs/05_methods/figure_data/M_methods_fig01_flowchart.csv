@@ -1,0 +1,17 @@
+quantity,value
+n_raw,25775.0
+n_excluded,4229.0
+n_cohort,21546.0
+pct_deceased,45.2
+n_features,34.0
+n_demographic,2.0
+n_clinical,5.0
+n_metastatic,23.0
+n_genomic,4.0
+n_train_min,17236.0
+n_test_max,4310.0
+repeats,10.0
+outer_folds,5.0
+inner_folds,5.0
+n_types,5.0
+perm_repeats,100.0
